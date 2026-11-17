@@ -1,0 +1,16 @@
+{
+  "ov_trip": 4.2,
+  "ov_release": 4.1,
+  "uv_trip": 2.8,
+  "uv_release": 3.0,
+  "charge_oc_trip": 10.0,
+  "charge_oc_release": 8.0,
+  "discharge_oc_trip": 20.0,
+  "discharge_oc_release": 16.0,
+  "ot_trip": 55.0,
+  "ot_release": 50.0,
+  "communication_timeout": 1.0,
+  "communication_release_age": 0.3,
+  "trip_delay": 0.2,
+  "recovery_delay": 0.5
+}

@@ -68,3 +68,9 @@ unittest는 GCC가 있는 환경에서 자동으로 C 코드를 컴파일하고,
 ## 구현 범위
 
 셀 밸런싱·온도센서 다중화·충방전 FET 드라이버·하드웨어 단락 보호·watchdog·절연·EMC는 포함하지 않습니다. 제품용 BMS는 별도의 회로와 시스템 수준 검증이 필요합니다. 이 저장소에서 입증하는 범위는 명시한 보호 정책의 소프트웨어 동작입니다.
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/bms-protection-simulator/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/bms-protection-simulator/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `bms-protection-simulator-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.
